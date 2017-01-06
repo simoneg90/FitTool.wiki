@@ -10,7 +10,7 @@ The tool consists in one single script (python/myFitter.py), which can perform:
 - run asimov test for an expected signal of 1 pb
 - run bias test with 4 different functions
 
-The script needs a file containing:
+The script needs a file containing:  
 1. the tree from which take the right branch and do an unbinned fit (for data)
 2. a histogram for the signal invariant mass distribution reweighted for a cross section of 1 pb
 3. a histogram for the MC background invariant distribution already weighted for each bkg dataset and the right lumi
