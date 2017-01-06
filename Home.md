@@ -11,8 +11,8 @@ The tool consists in one single script (python/myFitter.py), which can perform:
 - run bias test with 4 different functions
 
 The script needs a file containing:  
-1. The tree from which take the right branch and do an unbinned fit (for data)
-2. A histogram for the signal invariant mass distribution reweighted for a cross section of 1 pb
-3. A histogram for the MC background invariant distribution already weighted for each bkg dataset and the right lumi
+-1 The tree from which take the right branch and do an unbinned fit (for data)
+-2 A histogram for the signal invariant mass distribution reweighted for a cross section of 1 pb
+-3 A histogram for the MC background invariant distribution already weighted for each bkg dataset and the right lumi
 
 These are the possible options to be used when launching the script.
