@@ -36,6 +36,8 @@ work in progress. Here will be added all the information to run the fit tool as 
 * '--nExpected': set signal ratio for bias study
 * '--treeName': tree anem for the unbinned fit
 * '--setConstant': set the background (data) fit variables to setConstant(True). The default is False; in this case in the datacard the parameters of the bkg fit are set in the nuisance parameters list as _flatParam_
+* '--mcHisto': mc histogram name
+* '--sigHisto': signal histogram name
 
 ##Examples to run the script  
 ###Perform the fit
