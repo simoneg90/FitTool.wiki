@@ -39,9 +39,10 @@ work in progress. Here will be added all the information to run the fit tool as 
 * '--mcHisto': mc histogram name
 * '--sigHisto': signal histogram name
 * '--rVarName': tree branch/leaf name of the invariant mass (the realVar used in the fit)
-  parser.add_option('--rangeVarHigh', dest="rangeVarHigh", type="float", default="4000.",
-  parser.add_option('--rangeVarLow', dest="rangeVarLow", type="float", default="600.",
-  parser.add_option('--nDivisions', dest="nDivisions", type="int", default="40",
+* '--rangeVarHigh': high range limit of the realVar
+* '--rangeVarLow': low range limit of the realVar
+* '--nDivisions': bin width for plotting
+
 ##Examples to run the script  
 ###Perform the fit
 * python python/myFitter.py -i data_file.root --mh 740 --is signal_and_mc_histos_file.root
