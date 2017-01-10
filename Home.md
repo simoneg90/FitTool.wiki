@@ -38,7 +38,10 @@ work in progress. Here will be added all the information to run the fit tool as 
 * '--setConstant': set the background (data) fit variables to setConstant(True). The default is False; in this case, in the datacard, the parameters of the bkg fit are set in the nuisance list as _flatParam_
 * '--mcHisto': mc histogram name
 * '--sigHisto': signal histogram name
-
+* '--rVarName': tree branch/leaf name of the invariant mass (the realVar used in the fit)
+  parser.add_option('--rangeVarHigh', dest="rangeVarHigh", type="float", default="4000.",
+  parser.add_option('--rangeVarLow', dest="rangeVarLow", type="float", default="600.",
+  parser.add_option('--nDivisions', dest="nDivisions", type="int", default="40",
 ##Examples to run the script  
 ###Perform the fit
 * python python/myFitter.py -i data_file.root --mh 740 --is signal_and_mc_histos_file.root
