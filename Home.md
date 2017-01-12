@@ -42,6 +42,7 @@ work in progress. Here will be added all the information to run the fit tool as 
 * '--rangeVarHigh': high range limit of the realVar
 * '--rangeVarLow': low range limit of the realVar
 * '--nDivisions': bin width for plotting
+* '--doGOF': when performing the bias test, do also the GoodnessOfFit
 
 ##Examples to run the script  
 ###Perform the fit
